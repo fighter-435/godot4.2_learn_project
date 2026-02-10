@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dnc0xw8fn7y26"]
+
+[ext_resource type="Texture2D" uid="uid://b2wjb3pgnd2tq" path="res://shader/anim_player_head.png" id="1_xe0h2"]
+
+[resource]
+albedo_texture = ExtResource("1_xe0h2")

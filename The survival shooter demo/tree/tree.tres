@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://b8gnverb4d3bx"]
+
+[ext_resource type="Texture2D" uid="uid://dy58xxstvsbv1" path="res://tree/tree_tree.jpg" id="1_e5fwi"]
+[ext_resource type="Texture2D" uid="uid://dr4jdss2fv8dp" path="res://tree/treeN.png" id="2_jvc2l"]
+
+[resource]
+albedo_texture = ExtResource("1_e5fwi")
+metallic = 0.1
+roughness = 0.3
+normal_enabled = true
+normal_scale = 1.2
+normal_texture = ExtResource("2_jvc2l")

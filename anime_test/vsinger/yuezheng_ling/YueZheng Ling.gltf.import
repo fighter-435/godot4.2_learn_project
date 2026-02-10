@@ -1,0 +1,89 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://dgqk5555w7n16"
+path="res://.godot/imported/YueZheng Ling.gltf-d5692f6001aa6ca3e3cf0efa16dc8d17.scn"
+
+[deps]
+
+source_file="res://vsinger/yuezheng_ling/YueZheng Ling.gltf"
+dest_files=["res://.godot/imported/YueZheng Ling.gltf-d5692f6001aa6ca3e3cf0efa16dc8d17.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+import_script/path=""
+_subresources={
+"materials": {
+"belt": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/belt.tres"
+},
+"belt2": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/belt2.tres"
+},
+"black": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/black.tres"
+},
+"black2": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/black2.tres"
+},
+"eyes": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/eyes.tres"
+},
+"hair": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/hair.tres"
+},
+"icon": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/icon.tres"
+},
+"lash": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/lash.tres"
+},
+"mouth": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/mouth.tres"
+},
+"red": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/red.tres"
+},
+"skin": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/skin.tres"
+},
+"white": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/white.tres"
+},
+"yellow": {
+"use_external/enabled": true,
+"use_external/path": "res://vsinger/yuezheng_ling/yellow.tres"
+}
+}
+}
+gltf/naming_version=1
+gltf/embedded_image_handling=1

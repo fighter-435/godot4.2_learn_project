@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://ct1qk76uh4ujd"]
+
+[ext_resource type="Script" path="res://CharacterBody/player.gd" id="1_5k800"]
+[ext_resource type="Texture2D" uid="uid://bc0qfehexk4vm" path="res://icon.svg" id="1_ypbhj"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ep7qr"]
+radius = 85.5716
+
+[node name="player" type="CharacterBody2D"]
+script = ExtResource("1_5k800")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 0.5)
+shape = SubResource("CircleShape2D_ep7qr")
+
+[node name="Icon" type="Sprite2D" parent="."]
+texture = ExtResource("1_ypbhj")

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://dlrxrv22e3yv5"]
+
+[ext_resource type="Script" path="res://shape_cast/shape.gd" id="1_x1jft"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_tknoa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mdf4s"]
+
+[node name="shape" type="Node3D"]
+script = ExtResource("1_x1jft")
+
+[node name="ShapeCast3D" type="ShapeCast3D" parent="."]
+shape = SubResource("SphereShape3D_tknoa")
+target_position = Vector3(0, -6.29, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.67758, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+shape = SubResource("BoxShape3D_mdf4s")

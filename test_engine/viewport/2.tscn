@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://dvttn3545imku"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_23odb"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="SubViewport" type="SubViewport" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="SubViewport"]
+mesh = SubResource("SphereMesh_23odb")
+skeleton = NodePath("../..")

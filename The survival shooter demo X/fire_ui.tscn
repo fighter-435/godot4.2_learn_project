@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://s0tykiq74hf"]
+
+[ext_resource type="Texture2D" uid="uid://peg6puu8vryc" path="res://Fire_ui.png" id="1_je15s"]
+
+[node name="Fire_ui" type="Node2D"]
+
+[node name="FireUi" type="Sprite2D" parent="."]
+scale = Vector2(0.065, 0.065)
+texture = ExtResource("1_je15s")

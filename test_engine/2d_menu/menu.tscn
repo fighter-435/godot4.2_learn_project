@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://cu7eikkur8ofx"]
+
+[ext_resource type="Texture2D" uid="uid://b1r4jub7nxgmj" path="res://2d_menu/menu.png" id="1_651f7"]
+
+[node name="menu" type="Node2D"]
+
+[node name="Menu" type="Sprite2D" parent="."]
+texture = ExtResource("1_651f7")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(0.32, 0.355)

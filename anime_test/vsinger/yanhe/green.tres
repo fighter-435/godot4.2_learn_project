@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cjkxspu3ys6yk"]
+
+[resource]
+resource_name = "green"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0, 1, 0.8, 1)
+metallic = 0.2
+roughness = 0.8
+anisotropy_enabled = true

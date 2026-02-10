@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://b7qsd2e45capo"]
+
+[ext_resource type="Texture2D" uid="uid://d25o8kabkkugr" path="res://weapons/rifle/frame_color.png" id="1_08cmu"]
+[ext_resource type="Texture2D" uid="uid://cy5n6gsut3as2" path="res://weapons/rifle/frame_N.png" id="2_082o0"]
+
+[resource]
+albedo_texture = ExtResource("1_08cmu")
+metallic = 0.65
+metallic_specular = 1.0
+roughness = 0.62
+normal_enabled = true
+normal_texture = ExtResource("2_082o0")

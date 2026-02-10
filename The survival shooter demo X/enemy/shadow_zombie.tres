@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://4nvhelcfvi07"]
+
+[resource]
+resource_name = "shadow_zombie"
+disable_ambient_light = true
+albedo_color = Color(0, 0, 0, 1)

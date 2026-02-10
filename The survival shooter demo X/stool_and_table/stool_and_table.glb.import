@@ -1,0 +1,121 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://hja1jspfxo25"
+path="res://.godot/imported/stool_and_table.glb-2b9d8b8f6a0e8fba97c7e50a4a1e78cc.scn"
+
+[deps]
+
+source_file="res://stool_and_table/stool_and_table.glb"
+dest_files=["res://.godot/imported/stool_and_table.glb-2b9d8b8f6a0e8fba97c7e50a4a1e78cc.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+import_script/path=""
+_subresources={
+"materials": {
+"Material.001": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/Material.001.tres"
+},
+"box": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/box.tres"
+},
+"box1": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/box1.tres"
+},
+"box_blue": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/box_blue.tres"
+},
+"box_green": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/box_green.tres"
+},
+"box_pink": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/box_pink.tres"
+},
+"cake_cream": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/cake_cream.tres"
+},
+"cap": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/cap.tres"
+},
+"cap.001": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/cap.001.tres"
+},
+"capsule": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/capsule.tres"
+},
+"capsule_blue": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/capsule_blue.tres"
+},
+"capsule_green": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/capsule_green.tres"
+},
+"cross": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/cross.tres"
+},
+"handle": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/handle.tres"
+},
+"light": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/light.tres"
+},
+"metal": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/metal.tres"
+},
+"potion1": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/potion1.tres"
+},
+"potion2": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/potion2.tres"
+},
+"potion3": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/potion3.tres"
+},
+"stool": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/stool.tres"
+},
+"table": {
+"use_external/enabled": true,
+"use_external/path": "res://stool_and_table/mat/table.tres"
+}
+}
+}
+gltf/naming_version=1
+gltf/embedded_image_handling=1

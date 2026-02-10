@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://nk7rtg0rchej"]
+
+[ext_resource type="Texture2D" uid="uid://c1txka51ksisq" path="res://Player_Girl/face/eye.png" id="1_5bdpc"]
+
+[resource]
+albedo_texture = ExtResource("1_5bdpc")
+metallic = 0.1
+roughness = 0.3

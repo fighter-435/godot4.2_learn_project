@@ -1,0 +1,12 @@
+[gd_resource type="Environment" load_steps=2 format=3 uid="uid://ubynov5idnv5"]
+
+[ext_resource type="Sky" uid="uid://bw0u7gswxlwoa" path="res://sky_box/sky_box_main.tres" id="1_rfnum"]
+
+[resource]
+background_mode = 2
+sky = ExtResource("1_rfnum")
+ssao_enabled = true
+glow_enabled = true
+glow_intensity = 2.69
+glow_strength = 1.68
+glow_bloom = 0.02

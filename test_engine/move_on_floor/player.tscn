@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://dfy7b4fed2be0"]
+
+[ext_resource type="Texture2D" uid="uid://bc0qfehexk4vm" path="res://icon.svg" id="1_wwekd"]
+[ext_resource type="Script" path="res://move_on_floor/player.gd" id="1_xd2wu"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5pi3d"]
+radius = 41.0
+height = 134.0
+
+[node name="player" type="CharacterBody2D"]
+script = ExtResource("1_xd2wu")
+
+[node name="Icon" type="Sprite2D" parent="."]
+scale = Vector2(0.560001, 1)
+texture = ExtResource("1_wwekd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_5pi3d")
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+target_position = Vector2(0, 115)

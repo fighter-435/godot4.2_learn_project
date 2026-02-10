@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://c581m56ocj2vp"]
+
+[ext_resource type="Texture2D" uid="uid://brcpgud0hm7ur" path="res://terrain/terrain_anim_color_terrain.png" id="1_dhwk7"]
+[ext_resource type="Texture2D" uid="uid://dbu60bfwf65oc" path="res://terrain/terrain_terrain_l3dt_TN.png" id="2_hbwrq"]
+
+[resource]
+albedo_texture = ExtResource("1_dhwk7")
+metallic = 0.3
+roughness = 0.55
+normal_enabled = true
+normal_texture = ExtResource("2_hbwrq")

@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://ci7ukwtrci6hs"]
+
+[ext_resource type="Texture2D" uid="uid://yvuxagevio46" path="res://player/mouth_textures/mouth_smile.png" id="1_mkiem"]
+
+[resource]
+albedo_texture = ExtResource("1_mkiem")

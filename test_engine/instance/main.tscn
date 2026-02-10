@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://xdm8p4uk4bpe"]
+
+[ext_resource type="PackedScene" uid="uid://cyfy0yrlbtpjs" path="res://instance/player.tscn" id="1_ofo3x"]
+
+[node name="main" type="Node"]
+
+[node name="player" parent="." instance=ExtResource("1_ofo3x")]
+position = Vector2(305, 382)

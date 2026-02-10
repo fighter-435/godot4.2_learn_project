@@ -1,0 +1,34 @@
+[gd_scene load_steps=3 format=3 uid="uid://bb3ca267nda8r"]
+
+[ext_resource type="PackedScene" uid="uid://dfy7b4fed2be0" path="res://move_on_floor/player.tscn" id="1_oooj1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l4ui8"]
+size = Vector2(515, 61)
+
+[node name="main" type="Node2D"]
+
+[node name="player" parent="." instance=ExtResource("1_oooj1")]
+position = Vector2(129, 137)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(358, 556)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(247.5, 20.5)
+shape = SubResource("RectangleShape2D_l4ui8")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="."]
+position = Vector2(55, 363)
+rotation = 0.555023
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3"]
+position = Vector2(247.5, 20.5)
+shape = SubResource("RectangleShape2D_l4ui8")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="."]
+position = Vector2(845, 557)
+rotation = -0.427578
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(247.5, 20.5)
+shape = SubResource("RectangleShape2D_l4ui8")

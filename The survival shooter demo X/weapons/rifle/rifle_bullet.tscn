@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://chrxtl47663sf"]
+
+[ext_resource type="Script" path="res://weapons/rifle/rifle_bullet.gd" id="1_atelx"]
+[ext_resource type="Material" uid="uid://xiid7fd6grf5" path="res://weapons/rifle/fire_rifle.tres" id="1_qyfuj"]
+[ext_resource type="AudioStream" uid="uid://j1cv5f5r457i" path="res://audio/shoot_player.wav" id="3_oy141"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_hq5eb"]
+
+[node name="rifle_bullet" type="Node3D"]
+script = ExtResource("1_atelx")
+
+[node name="RayCast3D" type="RayCast3D" parent="."]
+target_position = Vector3(0, 0, 0)
+collision_mask = 8
+
+[node name="bullet" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.0398625, 0, 0, 0, -2.92532e-09, -0.0398625, 0, 0.0669235, -1.74245e-09, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_hq5eb")
+surface_material_override/0 = ExtResource("1_qyfuj")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("3_oy141")
+autoplay = true

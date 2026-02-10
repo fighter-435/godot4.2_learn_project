@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d1evr4yy58h4h"]
+
+[resource]
+resource_name = "potion1"
+cull_mode = 2
+albedo_color = Color(0.206463, 0.10641, 0.119595, 1)
+roughness = 0.5

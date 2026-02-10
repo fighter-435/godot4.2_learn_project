@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dhkc4vca8wh6i"]
+
+[ext_resource type="Texture2D" uid="uid://b3d35yisxrmal" path="res://player_girl/m.png" id="1_k5dva"]
+
+[resource]
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_k5dva")
+metallic = 0.1
+roughness = 0.7
+subsurf_scatter_enabled = true
+subsurf_scatter_strength = 0.3

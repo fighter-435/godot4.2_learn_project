@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dxxj0liq6agpe"]
+
+[resource]
+resource_name = "box_green"
+cull_mode = 2
+albedo_color = Color(0, 0.539993, 0.00761909, 1)
+roughness = 0.5

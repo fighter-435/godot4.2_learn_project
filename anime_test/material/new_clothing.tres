@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://cfowb2r8meqei"]
+
+[ext_resource type="Texture2D" uid="uid://cio3ac1w0g501" path="res://player_new_clothing.png" id="1_wywlx"]
+[ext_resource type="Texture2D" uid="uid://dppefv2xcpxfr" path="res://clo_N.png" id="2_xpchy"]
+
+[resource]
+resource_name = "new_clothing"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_wywlx")
+roughness = 0.04
+normal_enabled = true
+normal_texture = ExtResource("2_xpchy")

@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://baldv8g0eapb2"]
+
+[ext_resource type="Texture2D" uid="uid://i3xswvgcfl7n" path="res://klose/chr085_03_conv.png" id="1_my164"]
+
+[resource]
+resource_name = "c085_Hada1-Skinned"
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_my164")
+roughness = 0.7
+subsurf_scatter_enabled = true
+subsurf_scatter_strength = 0.3

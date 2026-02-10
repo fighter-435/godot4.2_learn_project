@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ci42hfofuukjf"]
+
+[resource]
+resource_name = "red"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.933334, 0, 0, 1)
+metallic = 0.1
+roughness = 0.8
+anisotropy_enabled = true

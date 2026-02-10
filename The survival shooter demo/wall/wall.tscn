@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://cpai2ion4e02t"]
+
+[ext_resource type="ArrayMesh" uid="uid://4wgodto1js5s" path="res://wall/wall.obj" id="1_daf5n"]
+[ext_resource type="Material" uid="uid://cpufuj848ybdf" path="res://wall/wall.tres" id="1_we5fo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uk452"]
+size = Vector3(2.0061, 2.00598, 0.275085)
+
+[node name="wall" type="StaticBody3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.396958, 0, 0, 0)
+material_override = ExtResource("1_we5fo")
+mesh = ExtResource("1_daf5n")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00158691, 0.0010376, 0.000274658)
+shape = SubResource("BoxShape3D_uk452")

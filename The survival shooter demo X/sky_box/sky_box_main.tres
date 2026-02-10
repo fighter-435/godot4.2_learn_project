@@ -1,0 +1,6 @@
+[gd_resource type="Sky" load_steps=2 format=3 uid="uid://bw0u7gswxlwoa"]
+
+[ext_resource type="Material" uid="uid://bdgymx5ifge8x" path="res://sky_box/sky_box_material.tres" id="1_16pn8"]
+
+[resource]
+sky_material = ExtResource("1_16pn8")

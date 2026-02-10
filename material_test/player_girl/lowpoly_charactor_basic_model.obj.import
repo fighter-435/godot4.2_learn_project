@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cnu6vt57v8x04"
+path="res://.godot/imported/lowpoly_charactor_basic_model.obj-8d71d33deca03a900de39034a294a21b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/lowpoly_charactor_basic_model.obj-8d71d33deca03a900de39034a294a21b.mesh"]
+
+source_file="res://player_girl/lowpoly_charactor_basic_model.obj"
+dest_files=["res://.godot/imported/lowpoly_charactor_basic_model.obj-8d71d33deca03a900de39034a294a21b.mesh", "res://.godot/imported/lowpoly_charactor_basic_model.obj-8d71d33deca03a900de39034a294a21b.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

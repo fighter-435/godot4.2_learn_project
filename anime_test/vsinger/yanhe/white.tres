@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://br8pi10ylfxjb"]
+
+[resource]
+resource_name = "white"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+metallic = 0.2
+roughness = 0.8
+anisotropy_enabled = true

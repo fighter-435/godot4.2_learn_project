@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://me63ofa8dpdb"]
+
+[ext_resource type="Material" uid="uid://bxce32oadbxc6" path="res://navigation3d/player.tres" id="1_a3vdb"]
+[ext_resource type="Script" path="res://navigation3d/character_body_3d.gd" id="1_qdaby"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ab506"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ef066"]
+
+[node name="CharacterBody3D" type="CharacterBody3D"]
+script = ExtResource("1_qdaby")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+material_override = ExtResource("1_a3vdb")
+mesh = SubResource("CapsuleMesh_ab506")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_ef066")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]

@@ -1,0 +1,52 @@
+[gd_scene load_steps=8 format=3 uid="uid://bjnfnlw0piv15"]
+
+[ext_resource type="Script" path="res://sun_or moon/sun_or_moon.gd" id="1_8ykim"]
+[ext_resource type="Material" uid="uid://baqbo6wggtfys" path="res://sun_or moon/sun_or_moon_sky_color.tres" id="2_3ibmo"]
+[ext_resource type="PackedScene" uid="uid://bto5dr6fjpjbk" path="res://sun_or moon/miku.tscn" id="3_87ppt"]
+
+[sub_resource type="Sky" id="Sky_36nhm"]
+sky_material = ExtResource("2_3ibmo")
+
+[sub_resource type="Environment" id="Environment_g8av5"]
+background_mode = 2
+sky = SubResource("Sky_36nhm")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_1dof2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gjqho"]
+albedo_color = Color(0.160851, 0.320459, 1, 1)
+metallic = 1.0
+roughness = 0.29
+
+[node name="sun_or_moon" type="Node3D"]
+script = ExtResource("1_8ykim")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_g8av5")
+
+[node name="sun" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -1, 8.74228e-08, 0, -8.74228e-08, -1, 0, 0, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="sun"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 36.5565, 0)
+light_energy = 2.0
+shadow_enabled = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(35.0556, 0, 0, 0, 35.0556, 0, 0, 0, 35.0556, 0, 0, 0)
+mesh = SubResource("PlaneMesh_1dof2")
+surface_material_override/0 = SubResource("StandardMaterial3D_gjqho")
+
+[node name="camera" type="Node3D" parent="."]
+
+[node name="Camera3D" type="Camera3D" parent="camera"]
+transform = Transform3D(0.7108, 0.229003, 0.665073, 0, 0.945519, -0.325568, -0.703395, 0.231414, 0.672074, 111.195, 25.698, 112.966)
+current = true
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+visible = false
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(49, 17, 308, 38, 311, 230, 33, 199)
+
+[node name="miku" parent="." instance=ExtResource("3_87ppt")]
+transform = Transform3D(-8.90356e-07, 0, 20.369, 0, 20.369, 0, -20.369, 0, -8.90356e-07, 27.999, -9.93425, 17.9724)

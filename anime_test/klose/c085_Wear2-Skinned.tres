@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://b24hlpc4o5j"]
+
+[ext_resource type="Texture2D" uid="uid://n1atc30231m4" path="res://klose/chr085_02_conv.png" id="1_dy6bm"]
+
+[resource]
+resource_name = "c085_Wear2-Skinned"
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_dy6bm")
+metallic = 0.72
+rim_enabled = true
+anisotropy_enabled = true

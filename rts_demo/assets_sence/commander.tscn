@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://dcujxaf2kbg8x"]
+
+[ext_resource type="Script" path="res://assets_sence/commander.gd" id="1_4ecys"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_462nw"]
+radius = 1.0
+
+[node name="commander" type="Node2D"]
+script = ExtResource("1_4ecys")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="select" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="select"]
+polygon = PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0)
+
+[node name="Polygon2D" type="Polygon2D" parent="select"]
+color = Color(0.129412, 0.364706, 1, 0.482353)
+polygon = PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0)
+
+[node name="point_select" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="point_select"]
+shape = SubResource("CircleShape2D_462nw")

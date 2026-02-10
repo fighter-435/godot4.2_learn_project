@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bas7eq6x53dwf"]
+
+[resource]
+resource_name = "skin"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.941177, 0.866667, 0.819608, 1)
+metallic = 0.1
+roughness = 0.7
+subsurf_scatter_enabled = true
+subsurf_scatter_strength = 0.3

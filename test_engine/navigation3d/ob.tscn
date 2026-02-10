@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bdflwee43x4rg"]
+
+[ext_resource type="Material" uid="uid://65b5xxlpfoi5" path="res://navigation3d/ob.tres" id="1_xuunx"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_lvu6a"]
+
+[node name="ob" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+material_override = ExtResource("1_xuunx")
+mesh = SubResource("SphereMesh_lvu6a")
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="."]
+estimate_radius = false
+radius = 2.0

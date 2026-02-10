@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://jd5wkpu1ymx1"]
+
+[ext_resource type="ArrayMesh" uid="uid://c3u887itel2o8" path="res://well/well_立方体.res" id="1_lyg4r"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Well立方体" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.232252, -0.100574, 0, 0.00392985)
+mesh = ExtResource("1_lyg4r")

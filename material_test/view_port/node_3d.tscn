@@ -1,0 +1,40 @@
+[gd_scene load_steps=6 format=3 uid="uid://cvqfu4yi4jdag"]
+
+[ext_resource type="SphereMesh" uid="uid://djkai0tkl441p" path="res://view_port/test_toon.tres" id="1_78i8g"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_fm388"]
+
+[sub_resource type="Sky" id="Sky_brwuq"]
+sky_material = SubResource("ProceduralSkyMaterial_fm388")
+
+[sub_resource type="Environment" id="Environment_8wh3n"]
+background_mode = 2
+sky = SubResource("Sky_brwuq")
+
+[sub_resource type="SphereMesh" id="SphereMesh_gcehu"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -0.258819, 0.965926, 0, -0.965926, -0.258819, 0, 7, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_8wh3n")
+
+[node name="CameraA" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.065, 0, 3.286)
+current = true
+
+[node name="TestToon" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.88291, 0, 0)
+mesh = ExtResource("1_78i8g")
+
+[node name="SubViewport" type="SubViewport" parent="."]
+transparent_bg = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="SubViewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.61486, 0, 0)
+mesh = SubResource("SphereMesh_gcehu")
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.675, 0, 3.012)

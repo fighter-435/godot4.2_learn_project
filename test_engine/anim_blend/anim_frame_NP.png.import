@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://c54py6fdnelln"
+path.s3tc="res://.godot/imported/anim_frame_NP.png-cc776792103177982779603cceadf31e.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "5d0906ad53312d5fdb00f0e67bc7c6f5"
+}
+
+[deps]
+
+source_file="res://anim_blend/anim_frame_NP.png"
+dest_files=["res://.godot/imported/anim_frame_NP.png-cc776792103177982779603cceadf31e.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=1
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=1
+roughness/src_normal="res://anim_blend/anim_frame_NP.png"
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bvp4ojypau40g"]
+
+[resource]
+resource_name = "pink"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.906332, 0.156708, 0.416231, 1)
+metallic = 0.2
+roughness = 0.8
+anisotropy_enabled = true

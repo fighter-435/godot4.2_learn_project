@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cpm6ws07yk1r3"]
+
+[resource]
+resource_name = "capsule_blue"
+cull_mode = 2
+albedo_color = Color(0, 0.537093, 0.906332, 1)
+roughness = 0.5

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://dvf5foqdgtkqo"]
+
+[ext_resource type="PackedScene" uid="uid://bsbhhixh2u37t" path="res://CharacterBody/floor.tscn" id="1_1pgfi"]
+[ext_resource type="PackedScene" uid="uid://ct1qk76uh4ujd" path="res://CharacterBody/player.tscn" id="2_8nber"]
+[ext_resource type="PackedScene" uid="uid://0dmu6ivfjfgx" path="res://CharacterBody/p_2.tscn" id="3_c7yd6"]
+
+[node name="main" type="Node"]
+
+[node name="floor" parent="." instance=ExtResource("1_1pgfi")]
+position = Vector2(376, 504)
+
+[node name="floor2" parent="." instance=ExtResource("1_1pgfi")]
+position = Vector2(852, 336)
+rotation = -0.686647
+
+[node name="player" parent="." instance=ExtResource("2_8nber")]
+position = Vector2(200, 190)
+
+[node name="p2" parent="." instance=ExtResource("3_c7yd6")]
+position = Vector2(457, 190)

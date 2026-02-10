@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://k1rb6vbnhbf1"]
+
+[ext_resource type="Texture2D" uid="uid://ceoxne0frev6h" path="res://player_other_objects.png" id="1_52ug7"]
+
+[resource]
+resource_name = "other_onjects"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_52ug7")
+roughness = 0.04

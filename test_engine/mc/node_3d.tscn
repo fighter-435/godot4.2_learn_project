@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://fbu2yq4su5vr"]
+
+[ext_resource type="Shader" path="res://mc/node_3d.gdshader" id="1_ue8xs"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_supgw"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_o1er4"]
+shader = ExtResource("1_ue8xs")
+shader_parameter/uv_scale = 1.7
+shader_parameter/color_alpha = 1.0
+
+[node name="Node3D" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_supgw")
+surface_material_override/0 = SubResource("ShaderMaterial_o1er4")

@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dnwxflsvj3bts"]
+
+[ext_resource type="Texture2D" uid="uid://dhthjvqpeaks6" path="res://player_new_face.png" id="1_d2rc0"]
+
+[resource]
+resource_name = "new_face"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_d2rc0")
+roughness = 0.04

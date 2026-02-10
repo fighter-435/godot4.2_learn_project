@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://cvfn1xkxisy3q"]
+
+[ext_resource type="Script" path="res://zero/Node2D.gd" id="1_i58l1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4s7tx"]
+radius = 0.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tvy1y"]
+size = Vector2(429, 264)
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_i58l1")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+scale = Vector2(1e-05, 1e-05)
+shape = SubResource("CircleShape2D_4s7tx")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(204.5, 122)
+shape = SubResource("RectangleShape2D_tvy1y")

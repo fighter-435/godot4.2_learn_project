@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dd7b81gw0asep"]
+
+[ext_resource type="Texture2D" uid="uid://dykqfaphmwl28" path="res://klose/chr085_eyes_conv.png" id="1_pqdmj"]
+
+[resource]
+resource_name = "c085_eyes-Skinned"
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_pqdmj")
+metallic = 0.3
+roughness = 0.5
+subsurf_scatter_enabled = true
+subsurf_scatter_strength = 0.3

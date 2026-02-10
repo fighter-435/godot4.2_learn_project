@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3 uid="uid://b5an0h31jn0o5"]
+
+[ext_resource type="Texture2D" uid="uid://bphlkmjwxp1y1" path="res://well/well_wellX.png" id="1_iymqb"]
+[ext_resource type="Texture2D" uid="uid://bjs8gehnw3uv0" path="res://well/well.D.jpg" id="2_gmfo7"]
+[ext_resource type="Texture2D" uid="uid://cp2qnmfbe0qyo" path="res://well/well.N.png" id="2_ntsrj"]
+
+[resource]
+albedo_texture = ExtResource("1_iymqb")
+normal_enabled = true
+normal_texture = ExtResource("2_ntsrj")
+heightmap_scale = 16.0
+heightmap_texture = ExtResource("2_gmfo7")
+heightmap_flip_texture = true

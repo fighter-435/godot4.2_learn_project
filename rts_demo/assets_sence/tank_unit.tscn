@@ -1,0 +1,64 @@
+[gd_scene load_steps=7 format=3 uid="uid://8i4mm6j53fjl"]
+
+[ext_resource type="Script" path="res://assets_sence/tank_unit.gd" id="1_467cn"]
+[ext_resource type="Texture2D" uid="uid://bvaj0th4ow6eo" path="res://assets/PNG/Default size/tankBlue_barrel1.png" id="1_t8p8c"]
+[ext_resource type="Texture2D" uid="uid://cybyag2xxvka4" path="res://assets/PNG/Default size/tankBody_blue_outline.png" id="2_bvyad"]
+[ext_resource type="Texture2D" uid="uid://yvq675bs6oq5" path="res://assets/tank_select.png" id="2_uc2lf"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lx1kq"]
+radius = 27.0185
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rukg2"]
+radius = 32.0
+
+[node name="tank_unit" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 3
+motion_mode = 1
+wall_min_slide_angle = 0.0
+script = ExtResource("1_467cn")
+
+[node name="TankSelect" type="Sprite2D" parent="."]
+visible = false
+scale = Vector2(1.525, 1.525)
+texture = ExtResource("2_uc2lf")
+
+[node name="TankBody" type="Node2D" parent="."]
+
+[node name="TankBodyBlueOutline" type="Sprite2D" parent="TankBody"]
+rotation = -1.5708
+texture = ExtResource("2_bvyad")
+
+[node name="Barrel" type="Node2D" parent="."]
+
+[node name="TankBlueBarrel1" type="Sprite2D" parent="Barrel"]
+position = Vector2(26.005, 0)
+rotation = 1.5708
+texture = ExtResource("1_t8p8c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_lx1kq")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="."]
+debug_enabled = true
+
+[node name="basis" type="Node2D" parent="."]
+
+[node name="forward" type="Node2D" parent="basis"]
+position = Vector2(51.5, 0)
+
+[node name="back" type="Node2D" parent="basis"]
+position = Vector2(-39.13, 0)
+
+[node name="left" type="Node2D" parent="basis"]
+position = Vector2(0, -36.085)
+
+[node name="right" type="Node2D" parent="basis"]
+position = Vector2(0, 39.785)
+
+[node name="avoid_area" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="avoid_area"]
+shape = SubResource("CircleShape2D_rukg2")

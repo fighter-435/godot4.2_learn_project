@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://1tc8fxuxn0ha"]
+
+[ext_resource type="Texture2D" uid="uid://bsekmp3758ptu" path="res://weapons/sniper_rifle/sight_color.png" id="1_vl21l"]
+[ext_resource type="Texture2D" uid="uid://dgd5ppfnq2lp" path="res://weapons/sniper_rifle/sight_N.png" id="2_84kc0"]
+
+[resource]
+albedo_texture = ExtResource("1_vl21l")
+metallic = 0.61
+roughness = 0.57
+normal_enabled = true
+normal_texture = ExtResource("2_84kc0")

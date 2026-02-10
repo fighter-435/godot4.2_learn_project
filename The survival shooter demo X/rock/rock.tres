@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dpfjnon1ovws"]
+
+[ext_resource type="Texture2D" uid="uid://boxb6gol4dbyp" path="res://rock/rock_rock_N.png" id="1_ohxld"]
+
+[resource]
+albedo_color = Color(0.601223, 0.601223, 0.601223, 1)
+metallic = 0.32
+roughness = 0.56
+normal_enabled = true
+normal_texture = ExtResource("1_ohxld")

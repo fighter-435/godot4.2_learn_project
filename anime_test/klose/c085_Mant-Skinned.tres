@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cptsuk0da1ltm"]
+
+[ext_resource type="Texture2D" uid="uid://n1atc30231m4" path="res://klose/chr085_02_conv.png" id="1_w4xrj"]
+
+[resource]
+resource_name = "c085_Mant-Skinned"
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_w4xrj")
+metallic = 0.34
+rim_enabled = true
+anisotropy_enabled = true

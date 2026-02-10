@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://esbjuas8a8ge"]
+
+[resource]
+resource_name = "hair"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.341176, 0.290196, 0.290196, 1)
+metallic = 0.2
+roughness = 0.5
+anisotropy_enabled = true

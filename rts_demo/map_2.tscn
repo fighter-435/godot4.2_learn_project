@@ -1,0 +1,120 @@
+[gd_scene load_steps=5 format=3 uid="uid://c1tbwdk56hkgw"]
+
+[ext_resource type="Script" path="res://map_2.gd" id="1_tqtte"]
+[ext_resource type="PackedScene" uid="uid://dcujxaf2kbg8x" path="res://assets_sence/commander.tscn" id="2_dha65"]
+[ext_resource type="PackedScene" uid="uid://8i4mm6j53fjl" path="res://assets_sence/tank_unit.tscn" id="3_t4xgg"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_xbg4p"]
+vertices = PackedVector2Array(1166, 24, 1173, 650, 14, 632, 15, 17)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(6, 7, 4, 642, 1184, 661, 1176, 15)])
+source_geometry_group_name = &"navigation_polygon_source_group"
+
+[node name="map2" type="Node2D"]
+script = ExtResource("1_tqtte")
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="."]
+navigation_polygon = SubResource("NavigationPolygon_xbg4p")
+
+[node name="commander" parent="." instance=ExtResource("2_dha65")]
+
+[node name="units" type="Node2D" parent="."]
+
+[node name="tank_unit" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(185, 223)
+
+[node name="tank_unit2" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(588, 127)
+
+[node name="tank_unit3" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(738, 351)
+
+[node name="tank_unit4" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(471, 402)
+
+[node name="tank_unit5" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(898, 146)
+
+[node name="tank_unit6" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(169, 429)
+
+[node name="tank_unit7" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(439, 226)
+
+[node name="tank_unit8" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(954, 538)
+
+[node name="tank_unit9" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(738, 418)
+
+[node name="tank_unit10" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(738, 482)
+
+[node name="tank_unit11" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(738, 557)
+
+[node name="tank_unit12" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(741, 287)
+
+[node name="tank_unit13" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(744, 212)
+
+[node name="tank_unit14" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(744, 143)
+
+[node name="tank_unit15" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(677, 215)
+
+[node name="tank_unit16" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(677, 290)
+
+[node name="tank_unit17" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(672, 362)
+
+[node name="tank_unit18" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(672, 426)
+
+[node name="tank_unit19" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(672, 493)
+
+[node name="tank_unit20" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(672, 568)
+
+[node name="tank_unit21" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(600, 529)
+
+[node name="tank_unit22" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(600, 455)
+
+[node name="tank_unit23" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(600, 393)
+
+[node name="tank_unit24" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(598, 324)
+
+[node name="tank_unit25" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(600, 247)
+
+[node name="tank_unit26" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(677, 69)
+
+[node name="tank_unit27" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(526, 533)
+
+[node name="tank_unit28" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(526, 467)
+
+[node name="tank_unit29" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(529, 359)
+
+[node name="tank_unit30" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(524, 287)
+
+[node name="tank_unit31" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(531, 200)
+
+[node name="tank_unit32" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(608, 187)
+
+[node name="tank_unit33" parent="units" instance=ExtResource("3_t4xgg")]
+position = Vector2(672, 137)

@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://cyfy0yrlbtpjs"]
+
+[ext_resource type="Script" path="res://instance/player.gd" id="1_dwwr4"]
+[ext_resource type="Texture2D" uid="uid://bc0qfehexk4vm" path="res://icon.svg" id="1_w2e83"]
+
+[node name="player" type="Node2D"]
+script = ExtResource("1_dwwr4")
+
+[node name="Icon" type="Sprite2D" parent="."]
+texture = ExtResource("1_w2e83")
+
+[node name="shoot_point" type="Node2D" parent="."]
+position = Vector2(156, -3)

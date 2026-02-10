@@ -1,0 +1,58 @@
+[gd_scene load_steps=15 format=3 uid="uid://dkafscx2oouhc"]
+
+[ext_resource type="ArrayMesh" uid="uid://cnu6vt57v8x04" path="res://player_girl/lowpoly_charactor_basic_model.obj" id="1_cuqnd"]
+[ext_resource type="Material" uid="uid://gnvwf4js7u4g" path="res://player_girl/skin.tres" id="2_o04e4"]
+[ext_resource type="Material" uid="uid://bycwkye8naa4h" path="res://player_girl/face.tres" id="3_3kure"]
+[ext_resource type="Material" uid="uid://dhkc4vca8wh6i" path="res://player_girl/m.tres" id="4_oh1jf"]
+[ext_resource type="Material" uid="uid://b1xr6kx3hhd67" path="res://player_girl/clo1.tres" id="5_o3w7d"]
+[ext_resource type="Material" uid="uid://rfgqc14bq8vq" path="res://player_girl/clo2.tres" id="6_gp74r"]
+[ext_resource type="Material" uid="uid://berasl6s71od1" path="res://player_girl/clo3.tres" id="7_v58ru"]
+[ext_resource type="Material" uid="uid://b5er2lf2rfptl" path="res://player_girl/nail.tres" id="8_evmxs"]
+[ext_resource type="Material" uid="uid://b2ex7l446jcdk" path="res://player_girl/clo4.tres" id="9_eq8o8"]
+[ext_resource type="Material" uid="uid://cjdy4yaa5d5wx" path="res://player_girl/clo5.tres" id="10_bffyp"]
+[ext_resource type="Material" uid="uid://2u04gbdhalp3" path="res://player_girl/hair.tres" id="11_k653x"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sahj1"]
+
+[sub_resource type="Sky" id="Sky_lk8ml"]
+sky_material = SubResource("ProceduralSkyMaterial_sahj1")
+
+[sub_resource type="Environment" id="Environment_w11yw"]
+background_mode = 2
+sky = SubResource("Sky_lk8ml")
+tonemap_exposure = 2.0
+ssao_enabled = true
+ssil_enabled = true
+glow_enabled = true
+glow_strength = 0.3
+adjustment_enabled = true
+adjustment_saturation = 1.5
+
+[node name="Node3D" type="Node3D"]
+
+[node name="LowpolyCharactorBasicModel" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_cuqnd")
+surface_material_override/0 = ExtResource("2_o04e4")
+surface_material_override/1 = ExtResource("3_3kure")
+surface_material_override/2 = ExtResource("4_oh1jf")
+surface_material_override/3 = ExtResource("5_o3w7d")
+surface_material_override/4 = ExtResource("6_gp74r")
+surface_material_override/5 = ExtResource("7_v58ru")
+surface_material_override/6 = ExtResource("8_evmxs")
+surface_material_override/7 = ExtResource("9_eq8o8")
+surface_material_override/8 = ExtResource("10_bffyp")
+surface_material_override/9 = ExtResource("7_v58ru")
+surface_material_override/10 = ExtResource("5_o3w7d")
+surface_material_override/11 = ExtResource("6_gp74r")
+surface_material_override/12 = ExtResource("5_o3w7d")
+surface_material_override/13 = ExtResource("11_k653x")
+surface_material_override/14 = ExtResource("6_gp74r")
+surface_material_override/15 = ExtResource("6_gp74r")
+surface_material_override/16 = ExtResource("6_gp74r")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.887815, 0.4602, 0, -0.4602, 0.887815, 0, 3.53292, 6.33701)
+light_energy = 0.5
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_w11yw")

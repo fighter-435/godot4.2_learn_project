@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3 uid="uid://climh0vje3h1l"]
+
+[ext_resource type="Script" path="res://Player_Girl/pistol_bullet.gd" id="1_dc8ek"]
+[ext_resource type="AudioStream" uid="uid://de431ooj0care" path="res://test-audio/kenney_sci-fi-sounds/Audio/laserLarge_003.ogg" id="2_twgbm"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_clnl2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dxcfk"]
+albedo_color = Color(0.439216, 0.647059, 0.0313726, 1)
+emission_enabled = true
+emission = Color(0.439216, 0.647059, 0.0313726, 1)
+emission_energy_multiplier = 16.0
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_rscp5"]
+
+[node name="pistol_bullet" type="Area3D"]
+script = ExtResource("1_dc8ek")
+
+[node name="bullet" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_clnl2")
+surface_material_override/0 = SubResource("StandardMaterial3D_dxcfk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_rscp5")
+
+[node name="fire" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("2_twgbm")
+autoplay = true

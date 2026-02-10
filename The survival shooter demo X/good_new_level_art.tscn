@@ -1,0 +1,643 @@
+[gd_scene load_steps=15 format=3 uid="uid://co2ms3ywl3b25"]
+
+[ext_resource type="Script" path="res://level_art.gd" id="1_suit8"]
+[ext_resource type="Environment" uid="uid://ubynov5idnv5" path="res://sky_box/level_art_environment.tres" id="3_1tcce"]
+[ext_resource type="PackedScene" uid="uid://b2nl8ndwub44r" path="res://good_new_terrain/good_new_terrain.tscn" id="4_t6vh4"]
+[ext_resource type="Material" uid="uid://2wu4b26g1me0" path="res://terrain/shiled.tres" id="8_5sdvq"]
+[ext_resource type="Script" path="res://zombies_instance.gd" id="8_cbb0w"]
+[ext_resource type="Script" path="res://I_zombie.gd" id="9_2u3pe"]
+[ext_resource type="PackedScene" uid="uid://g7rrpjy2wxci" path="res://player/player.tscn" id="12_q76br"]
+[ext_resource type="PackedScene" uid="uid://bq5pmx3bo8brb" path="res://stool_and_table/medicine_box.tscn" id="20_8jp02"]
+[ext_resource type="PackedScene" uid="uid://cy0lpe2mqdmm2" path="res://stool_and_table/cake.tscn" id="21_dgcub"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_opk0w"]
+radius = 76.4959
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_87bu4"]
+emission_shape = 2
+emission_sphere_radius = 76.5
+gravity = Vector3(0, 0, 0)
+tangential_accel_max = 30.0
+
+[sub_resource type="TextMesh" id="TextMesh_36lwx"]
+text = "=============
+=============
+"
+font_size = 127
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u3d0q"]
+size = Vector3(3206.64, 149.266, 3257.54)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ha0hn"]
+radius = 1.29707
+height = 6.70644
+
+[node name="level_art" type="Node3D"]
+script = ExtResource("1_suit8")
+
+[node name="anim" parent="." instance=ExtResource("12_q76br")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 53.3282, -0.289824, -499.313)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("3_1tcce")
+
+[node name="sun" type="Node3D" parent="."]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="sun"]
+transform = Transform3D(1, 0, 0, 0, -1, 8.74228e-08, 0, -8.74228e-08, -1, 0, 0, -1000)
+shadow_enabled = true
+
+[node name="good_new_terrain" parent="." instance=ExtResource("4_t6vh4")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="object" type="Node3D" parent="."]
+
+[node name="cake" parent="object" instance=ExtResource("21_dgcub")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.97152, 2.73127, -516.257)
+
+[node name="cake2" parent="object" instance=ExtResource("21_dgcub")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.97152, 2.73127, -519.071)
+
+[node name="cake3" parent="object" instance=ExtResource("21_dgcub")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.14382, 2.73127, -516.257)
+
+[node name="cake4" parent="object" instance=ExtResource("21_dgcub")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.14382, 2.73127, -519.071)
+
+[node name="cake5" parent="object" instance=ExtResource("21_dgcub")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.706063, 2.73127, -516.257)
+
+[node name="cake6" parent="object" instance=ExtResource("21_dgcub")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.706063, 2.73127, -519.071)
+
+[node name="cake7" parent="object" instance=ExtResource("21_dgcub")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8316, 2.73127, -516.257)
+
+[node name="cake8" parent="object" instance=ExtResource("21_dgcub")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8316, 2.73127, -519.071)
+
+[node name="medicine_box" parent="object" instance=ExtResource("20_8jp02")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160.873, 3.30083, -482.324)
+
+[node name="stop" type="Area3D" parent="object"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -509.545)
+collision_layer = 32
+collision_mask = 10
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="object/stop"]
+shape = SubResource("SphereShape3D_opk0w")
+
+[node name="shield" type="GPUParticles3D" parent="object/stop/CollisionShape3D"]
+material_override = ExtResource("8_5sdvq")
+cast_shadow = 0
+amount = 1000
+lifetime = 2.0
+process_material = SubResource("ParticleProcessMaterial_87bu4")
+draw_pass_1 = SubResource("TextMesh_36lwx")
+
+[node name="stop2" type="Area3D" parent="object"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 162.954, 0, -493.584)
+collision_layer = 32
+collision_mask = 10
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="object/stop2"]
+shape = SubResource("SphereShape3D_opk0w")
+
+[node name="shield2" type="GPUParticles3D" parent="object/stop2/CollisionShape3D"]
+material_override = ExtResource("8_5sdvq")
+cast_shadow = 0
+amount = 1000
+lifetime = 2.0
+process_material = SubResource("ParticleProcessMaterial_87bu4")
+draw_pass_1 = SubResource("TextMesh_36lwx")
+
+[node name="air_wall" type="StaticBody3D" parent="object"]
+collision_layer = 32
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="object/air_wall"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.104, 1512.91, 23.6736)
+shape = SubResource("BoxShape3D_u3d0q")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="object/air_wall"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.104, -1305.43, 23.6736)
+shape = SubResource("BoxShape3D_u3d0q")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="object/air_wall"]
+transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, 1410.27, 103.738, 23.6736)
+shape = SubResource("BoxShape3D_u3d0q")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="object/air_wall"]
+transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, -1408.06, 103.739, 23.6736)
+shape = SubResource("BoxShape3D_u3d0q")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="object/air_wall"]
+transform = Transform3D(1.91069e-15, -4.37114e-08, -1, -1, -4.37114e-08, 0, -4.37114e-08, 1, -4.37114e-08, 1.10394, 103.738, 1432.84)
+shape = SubResource("BoxShape3D_u3d0q")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="object/air_wall"]
+transform = Transform3D(1.91069e-15, -4.37114e-08, -1, -1, -4.37114e-08, 0, -4.37114e-08, 1, -4.37114e-08, 1.10407, 103.739, -1385.49)
+shape = SubResource("BoxShape3D_u3d0q")
+
+[node name="zombies" type="Node3D" parent="."]
+script = ExtResource("8_cbb0w")
+
+[node name="Area3D" type="Area3D" parent="zombies"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.3496, 7.56245)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D2" type="Area3D" parent="zombies"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.81931, 27.3652)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D3" type="Area3D" parent="zombies"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.897, 9.81931, 27.3652)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D4" type="Area3D" parent="zombies"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.897, 7.26369, 53.0476)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D5" type="Area3D" parent="zombies"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.897, 2.828, 105.075)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D6" type="Area3D" parent="zombies"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.0899, 2.25252, 174.58)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D7" type="Area3D" parent="zombies"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -65.4748, 2.6111, 174.58)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D8" type="Area3D" parent="zombies"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -65.4748, 3.34118, 241.704)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D9" type="Area3D" parent="zombies"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -93.5929, 1.66395, 241.704)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D9"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D10" type="Area3D" parent="zombies"]
+transform = Transform3D(0.7674, 0, 0.641168, 0, 1, 0, -0.641168, 0, 0.7674, -14.5277, 1.66395, 241.704)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D11" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -49.791, 1.66395, 313.687)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D11"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D12" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -150.351, 2.22013, 313.687)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D13" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -187.385, 2.81305, 364.096)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D13"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D14" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -231.329, 2.81305, 364.096)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D14"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D15" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -231.329, 2.81305, 318.898)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D15"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D16" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -305.345, 9.58462, 267.518)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D16"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D17" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -418.683, 30.7297, 267.518)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D17"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D18" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -489.31, 37.6577, 267.518)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D18"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D19" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -489.31, 29.7903, 330.076)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D19"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D20" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -489.31, 25.3516, 348.414)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D20"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D21" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -437.832, 5.36452, 393.251)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D21"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D22" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -375.468, 7.00827, 424.928)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D22"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D23" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -293.474, 23.5472, -1.38373)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D23"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D24" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -322.458, 25.4548, -1.38373)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D24"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D25" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -352.448, 28.5441, -1.38373)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D25"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D26" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -457.824, 29.3459, -1.38373)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D26"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D27" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -457.824, 30.2309, -28.2451)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D27"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D28" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -416.849, 30.7552, -12.4037)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D28"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D29" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -416.849, 34.6918, 16.4467)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D29"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D30" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -394.986, 42.9544, 64.7848)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D30"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D31" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -424.138, 40.3145, 64.7848)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D31"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D32" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -424.138, 42.6316, 117.246)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D32"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D33" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -496.111, 36.8325, 117.246)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D33"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D34" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -496.111, 46.6153, 172.06)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D34"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D35" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -646.856, 60.2458, 162.08)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D35"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D36" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -646.856, 70.8815, 224.638)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D36"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D37" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -342.685, 3.46379, -311.784)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D37"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D38" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -273.847, 3.46379, -311.784)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D38"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D39" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -273.847, 3.46379, -247.799)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D39"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D40" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -174.955, 9.62711, -247.799)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D40"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D41" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -21.947, 2.20738, -347.721)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D41"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D42" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -180.586, 1.74345, -347.721)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D42"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D43" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -143.537, 1.9937, -501.844)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D43"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D44" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -232.18, 1.08876, -496.235)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D44"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D45" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, -239.364, 1.13442, -461.149)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D45"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D46" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, 343.213, 17.6927, -461.149)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D46"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D47" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, 343.213, 17.6927, -434.022)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D47"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D48" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, 427.796, 24.2854, -547.404)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D48"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D49" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, 372.501, 26.4076, -547.404)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D49"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")
+
+[node name="Area3D50" type="Area3D" parent="zombies"]
+transform = Transform3D(0.633489, 0, -0.773752, 0, 1, 0, 0.773752, 0, 0.633489, 208.424, 2.01202, -313.809)
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("9_2u3pe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="zombies/Area3D50"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.02654, 0)
+shape = SubResource("CapsuleShape3D_ha0hn")

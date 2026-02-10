@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dv0s6bf30nrhf"]
+
+[resource]
+resource_name = "belt2"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.326658, 0.195666, 0.131344, 1)
+metallic = 0.3
+roughness = 0.8
+clearcoat_enabled = true

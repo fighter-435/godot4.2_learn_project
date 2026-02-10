@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://do55y7uvy77ep"]
+
+[ext_resource type="PackedScene" uid="uid://b48o5p0x5wmbw" path="res://anim_blend/anim.tscn" id="1_o6rfk"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_7tmwx"]
+
+[node name="shadow" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(10.71, 0, -9.36298e-07, 0, -0.321, 0, 9.36298e-07, 0, 10.71, 0, 0, 0)
+mesh = SubResource("BoxMesh_7tmwx")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.334086, 0.942542, 0, -0.942542, 0.334086, 0, 37.8976, 14.2312)
+shadow_enabled = true
+
+[node name="anim" parent="." instance=ExtResource("1_o6rfk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.295893, 0)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.739977, 1.90077)

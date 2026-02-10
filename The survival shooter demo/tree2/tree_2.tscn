@@ -1,0 +1,24 @@
+[gd_scene load_steps=6 format=3 uid="uid://bleu8hmxl6b5j"]
+
+[ext_resource type="ArrayMesh" uid="uid://d1s3lf8otbc2r" path="res://tree2/tree2_tree.res" id="1_mbyhu"]
+[ext_resource type="ArrayMesh" uid="uid://dr0184xpudyxa" path="res://tree2/tree2_leaves.res" id="2_2snr2"]
+[ext_resource type="Material" uid="uid://b8gnverb4d3bx" path="res://tree/tree.tres" id="2_k157e"]
+[ext_resource type="Material" uid="uid://m27uvyx5udrp" path="res://tree/leaves.tres" id="4_cn0nc"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_q0y7x"]
+radius = 0.680139
+height = 7.59114
+
+[node name="tree2" type="StaticBody3D"]
+
+[node name="Tree2Tree" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_mbyhu")
+surface_material_override/0 = ExtResource("2_k157e")
+
+[node name="Tree2Leaves" type="MeshInstance3D" parent="."]
+mesh = ExtResource("2_2snr2")
+surface_material_override/0 = ExtResource("4_cn0nc")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.66776, 0)
+shape = SubResource("CapsuleShape3D_q0y7x")

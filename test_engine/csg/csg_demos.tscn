@@ -1,0 +1,33 @@
+[gd_scene load_steps=4 format=3 uid="uid://bxnwphjnynskv"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_yh2t1"]
+
+[sub_resource type="Sky" id="Sky_3q8pf"]
+sky_material = SubResource("ProceduralSkyMaterial_yh2t1")
+
+[sub_resource type="Environment" id="Environment_jix40"]
+background_mode = 2
+sky = SubResource("Sky_3q8pf")
+ssao_enabled = true
+
+[node name="csg_demos" type="Node3D"]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="."]
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="CSGBox3D"]
+transform = Transform3D(0.713403, 0, 0, 0, 0.713403, 0, 0, 0, 0.713403, 0.420236, 0, 0)
+operation = 2
+
+[node name="CSGPolygon3D" type="CSGPolygon3D" parent="CSGBox3D"]
+transform = Transform3D(0.644093, 0, 0, 0, 0.717112, 0, 0, 0, 0.507884, 0.164101, 0.250816, 0.761976)
+operation = 2
+polygon = PackedVector2Array(0, 0, 0, 1, 0.760362, 0.452798, 1, 0)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.653421, 0, 0.756995, 0, 1, 0, -0.756995, 0, 0.653421, 1.734, 0, 1.397)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_jix40")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.37755, -2.3973e-08, 0.925989, -0.925989, -5.69795e-08, 0.37755, 4.37114e-08, -1, -4.37114e-08, 8.60672, 3.09904, 0)

@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://d36aoqdo3fuw1"]
+
+[ext_resource type="Texture2D" uid="uid://cvgk6i81d2log" path="res://weapons/rifle/stock_color.png" id="1_3a12p"]
+[ext_resource type="Texture2D" uid="uid://c15rodsp80s2r" path="res://weapons/rifle/stock_N.png" id="2_i2aid"]
+
+[resource]
+albedo_texture = ExtResource("1_3a12p")
+metallic = 0.71
+metallic_specular = 1.0
+roughness = 0.48
+normal_enabled = true
+normal_texture = ExtResource("2_i2aid")

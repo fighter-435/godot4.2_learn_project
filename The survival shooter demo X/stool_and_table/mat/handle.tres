@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dmv0lstyxjg8j"]
+
+[ext_resource type="Texture2D" uid="uid://ttk06turiei7" path="res://stool_and_table/stool_and_table_medical_box_handle.png" id="1_h2hyf"]
+
+[resource]
+resource_name = "handle"
+cull_mode = 2
+albedo_color = Color(0.0909242, 0.368324, 0.906332, 1)
+roughness = 0.5
+normal_enabled = true
+normal_texture = ExtResource("1_h2hyf")

@@ -1,0 +1,50 @@
+[gd_scene load_steps=5 format=3 uid="uid://bydc6nueuipn1"]
+
+[ext_resource type="ArrayMesh" uid="uid://bsoqrct1hyvrb" path="res://terrain_mesh/terrain.res" id="1_2bq34"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_8eoya"]
+sky_top_color = Color(0, 0.568627, 0.792157, 1)
+sky_horizon_color = Color(0.878431, 0.952941, 1, 1)
+sky_curve = 0.252269
+ground_bottom_color = Color(0, 0.545098, 0.760784, 1)
+ground_horizon_color = Color(0.592157, 0.847059, 1, 1)
+
+[sub_resource type="Sky" id="Sky_4bbha"]
+sky_material = SubResource("ProceduralSkyMaterial_8eoya")
+radiance_size = 4
+
+[sub_resource type="Environment" id="Environment_bp26p"]
+background_mode = 2
+sky = SubResource("Sky_4bbha")
+ambient_light_color = Color(1, 1, 1, 1)
+tonemap_mode = 3
+tonemap_exposure = 0.8
+ssao_enabled = true
+ssao_sharpness = 0.0
+ssao_light_affect = 1.0
+ssil_enabled = true
+ssil_intensity = 2.0
+sdfgi_enabled = true
+glow_enabled = true
+adjustment_enabled = true
+adjustment_brightness = 1.2
+adjustment_saturation = 1.2
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Terrain" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.00124519, 0, 0, 0, 0.00124519, 0, 0, 0, 0.00124519, 0.62211, 1.19209e-07, 0.336761)
+mesh = ExtResource("1_2bq34")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_bp26p")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.909961, 0.414693, 0, -0.414693, 0.909961, 0, 5.17863, 7.20239)
+light_energy = 0.5
+
+[node name="DirectionalLight_Dark" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.909961, 0.414693, 0, -0.414693, 0.909961, 0, 4.01643, 0)
+visible = false
+light_energy = 0.75
+light_negative = true

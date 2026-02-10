@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://cl4w1iia01u3q"]
+
+[ext_resource type="Texture2D" uid="uid://byov5ocfxhord" path="res://weapons/sniper_rifle/trigger_color.png" id="1_qhsnx"]
+[ext_resource type="Texture2D" uid="uid://xpd5odiobbd0" path="res://weapons/sniper_rifle/trigger_N.png" id="2_xdk3u"]
+
+[resource]
+albedo_texture = ExtResource("1_qhsnx")
+metallic = 0.57
+roughness = 0.51
+normal_enabled = true
+normal_texture = ExtResource("2_xdk3u")

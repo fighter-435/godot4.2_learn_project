@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://bsdk5nmf7r2od"]
+
+[ext_resource type="Material" uid="uid://br3hcdjpuqipb" path="res://material/toon.tres" id="1_2e7d6"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_pmyq0"]
+material = ExtResource("1_2e7d6")
+
+[node name="Node3D" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_pmyq0")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.31674)
+cull_mask = 1047554
+current = true
+
+[node name="Camera3D2" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.42197)
+cull_mask = 1047553

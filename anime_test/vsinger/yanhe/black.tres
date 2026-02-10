@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://h556xd6wmys3"]
+
+[resource]
+resource_name = "black"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.117137, 0.231091, 0.379992, 1)
+metallic = 0.2
+roughness = 0.8
+rim_enabled = true
+anisotropy_enabled = true

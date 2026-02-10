@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://x078v4qvo0o7"]
+
+[ext_resource type="Texture2D" uid="uid://bt6ybxnbc0xeb" path="res://vsinger/yuezheng_ling/eyes_yuezheng ling.png" id="1_ho67q"]
+
+[resource]
+resource_name = "eyes"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_ho67q")
+metallic = 0.2
+roughness = 0.5
+subsurf_scatter_enabled = true
+subsurf_scatter_strength = 0.2

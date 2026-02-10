@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://4rvecdt31x"]
+
+[ext_resource type="PackedScene" uid="uid://cwvh6rui3ec8a" path="res://shape_key_test/character/demo1.tscn" id="1_8qhlb"]
+
+[node name="shape_key_test" type="Node3D"]
+
+[node name="demo1" parent="." instance=ExtResource("1_8qhlb")]

@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://d0mqp7qlddy56"]
+
+[ext_resource type="Texture2D" uid="uid://beb4d1rgvubtt" path="res://vsinger/yuezheng_ling/icon_yuezhengling.png" id="1_jsx4t"]
+
+[resource]
+resource_name = "icon"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_jsx4t")
+metallic = 0.1
+roughness = 0.5
+anisotropy_enabled = true

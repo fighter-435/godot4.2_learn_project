@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bkk6nrikhwj73"]
+
+[resource]
+resource_name = "black2"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0, 0, 0, 1)
+metallic = 0.8
+clearcoat_enabled = true

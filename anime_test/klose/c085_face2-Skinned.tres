@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://drtcphewhp153"]
+
+[ext_resource type="Texture2D" uid="uid://d4g7mhndpx2oo" path="res://klose/chr085_00_conv.png" id="1_uhp3l"]
+
+[resource]
+resource_name = "c085_face2-Skinned"
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_uhp3l")
+roughness = 0.7
+subsurf_scatter_enabled = true
+subsurf_scatter_strength = 0.3

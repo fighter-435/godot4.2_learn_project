@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://belg53ntt2g00"]
+
+[ext_resource type="Material" uid="uid://suh2wbqwe3uj" path="res://weapons/sniper_rifle/sniper_rifle_fire.tres" id="1_edkgv"]
+[ext_resource type="Script" path="res://weapons/sniper_rifle/sniper_rifle_bullet.gd" id="1_plih3"]
+[ext_resource type="AudioStream" uid="uid://82eeus12fgxp" path="res://audio/shoot_red_bot.wav" id="3_n8xml"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_x2o05"]
+
+[node name="sniper_rifle_bullet" type="Node3D"]
+script = ExtResource("1_plih3")
+
+[node name="RayCast3D" type="RayCast3D" parent="."]
+target_position = Vector3(0, 0, 0)
+collision_mask = 8
+
+[node name="bullet" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.0782311, 0, 0, 0, -3.41958e-09, -0.0782311, 0, 0.0782311, -3.41958e-09, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_x2o05")
+surface_material_override/0 = ExtResource("1_edkgv")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("3_n8xml")
+autoplay = true

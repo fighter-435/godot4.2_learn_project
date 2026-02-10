@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://e48mvxjreoq0"
+path.s3tc="res://.godot/imported/anim_hair.png-e6e387fa9a9e930bc7f6616c02e3eb79.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "bce562a5d5ad6c9031ab8e21e82ab591"
+}
+
+[deps]
+
+source_file="res://player/main/anim_hair.png"
+dest_files=["res://.godot/imported/anim_hair.png-e6e387fa9a9e930bc7f6616c02e3eb79.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

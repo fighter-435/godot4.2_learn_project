@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://vhhi6i611svu"]
+
+[ext_resource type="Shader" path="res://mc/node_3d.gdshader" id="1_e3uye"]
+
+[resource]
+shader = ExtResource("1_e3uye")
+shader_parameter/uv_scale = 1.7
+shader_parameter/color_alpha = 1.0

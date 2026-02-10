@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bt4w8ir7ewhgv"]
+
+[ext_resource type="Texture2D" uid="uid://st4m7hwnvvgh" path="res://vsinger/yanhe/eyes_yanhe.png" id="1_8d21n"]
+
+[resource]
+resource_name = "eyes"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_8d21n")
+metallic = 0.1
+roughness = 0.7
+subsurf_scatter_enabled = true
+subsurf_scatter_strength = 0.2
