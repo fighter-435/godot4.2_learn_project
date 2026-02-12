@@ -6,7 +6,12 @@
 background_mode = 2
 sky = ExtResource("1_rfnum")
 ssao_enabled = true
+ssil_enabled = true
+sdfgi_enabled = true
 glow_enabled = true
-glow_intensity = 2.69
-glow_strength = 1.68
-glow_bloom = 0.02
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.03
+volumetric_fog_albedo = Color(0.513726, 0.721569, 0.815686, 1)
+volumetric_fog_length = 24.0
+adjustment_enabled = true
+adjustment_contrast = 1.2

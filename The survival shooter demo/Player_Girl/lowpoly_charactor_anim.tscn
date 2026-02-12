@@ -14271,7 +14271,7 @@ mesh = SubResource("ArrayMesh_d3tu5")
 skin = SubResource("Skin_ss0vt")
 
 [node name="left_hand" type="BoneAttachment3D" parent="skeleton/Skeleton3D"]
-transform = Transform3D(1, 5.64015e-07, 1.4361e-06, -5.06644e-07, 1, -6.26302e-08, -1.39978e-06, 5.91081e-08, 1, 0.940399, 1.06457, -0.0956374)
+transform = Transform3D(1, -8.59038e-07, 1.39978e-06, 8.3483e-07, 1, -4.48764e-08, -1.40164e-06, 2.92487e-08, 1, 0.940399, 1.06457, -0.0956373)
 bone_name = "hand.L"
 bone_idx = 6
 
@@ -14288,7 +14288,7 @@ mesh = SubResource("ArrayMesh_y2uvb")
 skeleton = NodePath("")
 
 [node name="right_hand" type="BoneAttachment3D" parent="skeleton/Skeleton3D"]
-transform = Transform3D(1, 5.0692e-07, -1.20793e-06, -5.18555e-07, 1, -1.583e-08, 1.21445e-06, -6.11351e-09, 1, -0.940399, 1.06457, -0.0956372)
+transform = Transform3D(1, 8.58963e-07, -1.20048e-06, -8.72459e-07, 1, -1.64551e-07, 1.20606e-06, 1.42608e-07, 1, -0.940399, 1.06457, -0.0956372)
 bone_name = "hand.R"
 bone_idx = 30
 
